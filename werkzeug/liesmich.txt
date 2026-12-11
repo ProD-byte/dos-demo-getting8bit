@@ -1,0 +1,15 @@
+GETTING 8 BIT - eine Demo fuer die Dave Box
+===========================================
+
+Ein Roboter sitzt nachts am See und spielt Floete fuer den Mond.
+Eine DOS-Demo zum ganzen Lied "Getting 8 Bit" von ProDMusicKI (4:36 Minuten).
+
+Start:      DEMO.EXE
+Beenden:    ESC
+Optionen:   DEMO -t 120      ab Sekunde 120 starten
+            DEMO -nosound    ohne Ton (Zeit vom PC-Takt)
+
+Braucht:    386/486 oder besser, VGA, Sound Blaster (BLASTER-Variable),
+            ca. 8 MB Speicher. LIED.RAW muss neben DEMO.EXE liegen.
+Technik:    VGA Mode 13h, 8-Bit-PCM 22 kHz ueber Sound-Blaster-DMA
+            (Auto-Init), Bild folgt der Abspielposition. DJGPP, CWSDPMI.
